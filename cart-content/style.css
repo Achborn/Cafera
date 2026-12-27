@@ -41,7 +41,6 @@ body {
     display: flex;
     flex-direction: column;
     max-width: 1440px;
-    overflow: auto;
     margin: 0 auto;
     background-color: var(--main-background);
 }
@@ -112,7 +111,6 @@ li {
 .content-display {
     flex: 1;
     width: 100%;
-    max-height: 600px;
     overflow-y: auto;
     overflow-x: hidden;
     scroll-behavior: smooth;
@@ -128,7 +126,7 @@ li {
 
 .items {
     width: 95%;
-    min-height: 8vh;
+    min-height: 100px;
     flex-shrink: 0;
     background-color: var(--secondary-dark-surfaces);
     font-size: clamp(1.8rem, 2vw, 3rem);
@@ -158,10 +156,9 @@ li {
 }
 
 .item-price {
-    width: 70px;
+    min-width: 90px;
     font-size: clamp(1rem, 1.5vw, 2rem);
     font-family: var(--font-body-buttons);
-    align-self: center;
     text-align: center;
     color: var(--cards-section-background);
     background-color: var(--buttons-accent);
@@ -186,6 +183,7 @@ li {
     background-color: #9E382B;
     border-radius: 15px;
     border: none;
+    cursor: pointer;
     font-family: var(--font-body-buttons);
     font-weight: var(--font-heading-weight);
     letter-spacing: var(--letter-spacing-buttons);
@@ -197,6 +195,11 @@ li {
 
 .remove-item:hover, .remove-item:active {
     background-color: #832d22;
+}
+
+.remove-item:focus-visible {
+    outline: 3px solid var(--buttons-accent);
+    outline-offset: 3px;
 }
 
 .total-price {
