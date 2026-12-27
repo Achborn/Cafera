@@ -37,6 +37,22 @@ let products = [
         price : 4.85,
         category : "Flat white",
         available : true
+    },
+
+    {
+        id : 6,
+        name : "Vanilla Cloud Cold Brew",
+        price : 4.40,
+        category : "Cold brew",
+        available : true
+    },
+
+    {
+        id : 7,
+        name : "Caramel Velvet Latte",
+        price : 5.20,
+        category : "Latte",
+        available : true
     }
 ]
 
@@ -72,3 +88,27 @@ btn.addEventListener("click", function() {
         noProduct.textContent = "No Products found!";
     }
 })
+
+    // Add to cart 
+
+let cart = [];
+const buttons = document.querySelectorAll(".order-btn");
+const cartCount = document.querySelector(".cart-count");
+let countRes = 0;
+cartCount.style.display = "none";
+
+buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+        let input = btn.dataset.id;
+        const productId = products.find((product) => {return product.id === Number(input);});
+        let existingProduct = cart.find((product) => {return product.id === productId.id;});
+        if(!existingProduct)
+            cart.push(productId);
+        localStorage.setItem("cart-items", JSON.stringify(cart));
+        countRes = cart.length;
+        cartCount.textContent = countRes;
+        cartCount.style.display = "block";
+        console.log(productId);
+    })
+})
+

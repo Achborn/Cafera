@@ -14,6 +14,11 @@
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="#">About</a></li>
                 <li><a href="#">Menu</a></li>
+                <li><a class="shopping-cart" href="../cart-content/index.html">
+                    <img src="../Images/shopping-cart.svg" alt="Shopping cart">
+                    <span class="cart-count"></span>
+                    </a>
+                </li>
             </ul>
         </nav>
 
@@ -22,7 +27,13 @@
             <div class="filter-container">
                 <div class="filtering">
                     <label for="categories">Category : </label>
-                    <input class="filter" type="text" spellcheck="true">
+                    <select class="filter">
+                        <option value="">Choose a category</option>
+                        <option value="Latte">Latte</option>
+                        <option value="Mocha">Mocha</option>
+                        <option value="Cold brew">Cold brew</option>
+                        <option value="Cappuccino">Cappuccino</option>
+                    </select>
                     <button id="search-btn"><img src="images/search.svg" alt="search icon" width="15px"></button>
                 </div>
             </div>
@@ -33,7 +44,7 @@
                 <img src="images/Maple Cloud Latte.jpeg" alt="">
                 <h1>Maple Cloud Latte</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="1" class="order-btn">Order</button>
                     <p>$4.75</p>
                 </div>
             </div>
@@ -41,7 +52,7 @@
                 <img src="images/Midnight Mocha .jpeg" alt="">
                 <h1>Midnight Mocha</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="2" class="order-btn">Order</button>
                     <p>$5.25</p>
                 </div>
             </div>
@@ -49,7 +60,7 @@
                 <img src="images/Honey Oat Cappuccino.jpeg" alt="">
                 <h1>Honey Oat Cappuccino</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="3" class="order-btn">Order</button>
                     <p>$4.95</p>
                 </div>
             </div>
@@ -57,7 +68,7 @@
                 <img src="images/Citrus Cold Brew.jpeg" alt="">
                 <h1>Citrus Cold Brew</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="4" class="order-btn">Order</button>
                     <p>$4.50</p>
                 </div>
             </div>
@@ -65,7 +76,7 @@
                 <img src="images/Vanilla Bean Flat White.jpeg" alt="">
                 <h1>Vanilla Bean Flat White</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="5" class="order-btn">Order</button>
                     <p>$4.85</p>
                 </div>
             </div>
@@ -73,7 +84,7 @@
                 <img src="images/Vanilla Cloud Cold Brew.jpeg" alt="">
                 <h1>Vanilla Cloud Cold Brew</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="6" class="order-btn">Order</button>
                     <p>$4.40</p>
                 </div>
             </div>
@@ -81,7 +92,7 @@
                 <img src="images/Caramel Velvet Latte.jpeg" alt="">
                 <h1>Caramel Velvet Latte</h1>
                 <div class="btn-price">
-                    <a href="">order</a>
+                    <button data-id="7" class="order-btn">Order</button>
                     <p>$5.20</p>
                 </div>
             </div>
